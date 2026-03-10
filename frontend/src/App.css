@@ -1,0 +1,112 @@
+body{
+  margin:0;
+  padding:0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.main-container{
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+}
+
+.tracker{
+  width:420px;
+  height:621px;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+.chart{
+  width:420px;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+h2{
+  margin-bottom:20px;
+  color:#333;
+}
+
+input{
+  width:90%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:8px;
+  border:1px solid #ddd;
+  font-size:14px;
+}
+
+input:focus{
+  border-color:#667eea;
+  outline:none;
+}
+
+button{
+  background:#667eea;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:8px;
+  margin-top:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#5a67d8;
+  transform:scale(1.05);
+}
+
+select{
+  padding:8px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  margin-top:5px;
+}
+
+.expense-list{
+  height:150px;
+  overflow-y:auto;
+  margin-top:10px;
+}
+.expense-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#f7f7f7;
+  padding:10px;
+  border-radius:8px;
+  margin-top:8px;
+}
+
+.expense-item button{
+  background:#ff4d4d;
+}
+
+.expense-item button:hover{
+  background:#e60000;
+}
+
+.stats{
+  margin-top:20px;
+  background:#f4f4f4;
+  padding:15px;
+  border-radius:10px;
+}
+
+.stats p{
+  margin:6px 0;
+  font-weight:500;
+}
